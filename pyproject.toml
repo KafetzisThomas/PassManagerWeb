@@ -13,7 +13,7 @@ dependencies = [
     "django-crispy-forms==2.7",
     "gunicorn==26.2.0",
     "psycopg2-binary==2.9.13",
-    "pyotp==2.10.0",
+    "pyotp==2.12.2",
     "python-dotenv==1.2.4",
     "qrcode[pil]>=8.2",
     "requests>=2.34.2",
