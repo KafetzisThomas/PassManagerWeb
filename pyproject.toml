@@ -14,7 +14,7 @@ dependencies = [
     "gunicorn==27.0.1",
     "psycopg2-binary==2.9.13",
     "pyotp==2.12.5",
-    "python-dotenv==1.2.4",
+    "python-dotenv==1.2.5",
     "qrcode[pil]>=8.2",
     "requests>=2.34.2",
     "uvicorn==0.55.0",
